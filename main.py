@@ -5,11 +5,7 @@ import argparse
 import os
 from pathlib import Path
 
-LINE = (
-    "I'd spend it becoming presentable enough to go home: $38 motel shower "
-    "and clean socks, $27 soup and bread, $35 bus ticket - so my mom opens "
-    "the door to her kid, not a stranger."
-)
+LINE = '$100: $40 bus home, $25 shower and a clean shirt, $35 groceries — arriving as her son, not a headline.'
 
 
 def output_dir() -> Path:
